@@ -1,0 +1,31 @@
+label,title
+bug,Ứng dụng bị treo khi đăng nhập
+bug,Màn hình trắng sau khi mở ứng dụng
+bug,Nút lưu báo lỗi khi bấm
+bug,Trang tìm kiếm bị treo
+bug,Tải ảnh lên thất bại
+bug,Ứng dụng bị văng khi mở ảnh
+bug,Trang báo lỗi khi xuất tệp
+bug,Bấm nút lưu nhưng dữ liệu bị mất
+bug,Đăng nhập thất bại dù mật khẩu đúng
+bug,Màn hình bị đen khi xem ảnh
+feature,Thêm chế độ tối cho giao diện
+feature,Mong có tùy chọn đổi màu nền
+feature,Đề xuất bổ sung bộ lọc ngày
+feature,Thêm chức năng xuất báo cáo PDF
+feature,Hỗ trợ thêm tiếng Việt
+feature,Mong có nút tải ảnh hàng loạt
+feature,Bổ sung tùy chọn sắp xếp theo tên
+feature,Đề xuất thêm chế độ ngoại tuyến
+feature,Cho phép đổi kích thước chữ
+feature,Hỗ trợ xuất tệp Excel
+question,Làm sao để đổi mật khẩu
+question,Cách sử dụng bộ lọc ngày là gì
+question,Hướng dẫn đăng nhập ở đâu
+question,Tôi tìm tài liệu ở đâu
+question,Làm thế nào để tải ảnh lên
+question,Cách đổi màu nền như thế nào
+question,Làm sao để lấy lại dữ liệu
+question,Tùy chọn xuất tệp nằm ở đâu
+question,Có hướng dẫn sử dụng không
+question,Làm thế nào để mở báo cáo
