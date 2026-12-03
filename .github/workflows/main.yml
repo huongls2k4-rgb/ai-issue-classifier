@@ -1,0 +1,27 @@
+name: Phân loại issue
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      title:
+        description: Tiêu đề issue bằng tiếng Việt
+        required: true
+        type: string
+        default: Ứng dụng bị treo khi xuất báo cáo
+
+permissions:
+  contents: read
+
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Gợi ý nhãn và đánh giá mô hình
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title || inputs.title }}
+        run: python3 classify.py --evaluate
